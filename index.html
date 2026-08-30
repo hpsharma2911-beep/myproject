@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Haripriya Sharma — B.Tech CSE student portfolio">
+  <title>Haripriya Sharma | CSE Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor-glow"></div>
+
+  <header class="navbar">
+    <a href="#home" class="logo">H<span>S</span>.</a>
+    <button class="menu-btn" aria-label="Toggle navigation">☰</button>
+    <nav class="nav-links">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-text reveal">
+        <p class="eyebrow">B.TECH CSE • DEVELOPER • PROBLEM SOLVER</p>
+        <h1>Hi, I'm <span>Haripriya</span> Sharma.</h1>
+        <h2>I build ideas into <span class="typed-text"></span><span class="cursor">|</span></h2>
+        <p class="hero-description">
+          Computer Science & Engineering student at Lovely Professional University,
+          passionate about programming, web development, DSA, and technology that solves real-world problems.
+        </p>
+        <div class="hero-buttons">
+          <a class="btn primary" href="#projects">Explore My Work <span>↗</span></a>
+          <a class="btn secondary" href="#contact">Let's Connect</a>
+        </div>
+        <div class="social-row">
+          <a href="https://github.com/hpsharma2911-beep" aria-label="GitHub" class="social-link" title="Add your GitHub link">GitHub</a>
+          <a href="https://www.linkedin.com/in/haripriya-sharma29/" aria-label="LinkedIn" class="social-link" title="Add your LinkedIn link">LinkedIn</a>
+          <a href="mailto:hpsharma2911@gmail.com" class="social-link">Email</a>
+        </div>
+      </div>
+
+      <div class="hero-card reveal">
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+        <div class="profile-placeholder">
+          <img src="profile.jpg" alt="Haripriya Sharma">
+        </div>
+        <div class="floating-tag tag-one">C++</div>
+        <div class="floating-tag tag-two">Python</div>
+        <div class="floating-tag tag-three">Web Dev</div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">01 • ABOUT ME</p>
+        <h2>Curious mind.<br><span>Builder at heart.</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p>
+            I'm Haripriya Sharma, a B.Tech Computer Science & Engineering student at
+            Lovely Professional University. I enjoy turning programming concepts into
+            practical projects and continuously improving my problem-solving skills.
+          </p>
+          <p>
+            My learning journey covers C, C++, Python, HTML, CSS, JavaScript and
+            Data Structures & Algorithms. I also enjoy participating in hackathons,
+            competitions and hands-on technology projects.
+          </p>
+          <p>
+            One of my key projects is a <strong>stress detection device</strong> that
+            measures stress using GSR (Galvanic Skin Response), combining software,
+            electronics and a real-world social application.
+          </p>
+        </div>
+        <div class="about-stats reveal">
+          <div class="stat"><strong>CSE</strong><span>My academic field</span></div>
+          <div class="stat"><strong>DSA</strong><span>Problem-solving focus</span></div>
+          <div class="stat"><strong>Build</strong><span>Learn by creating</span></div>
+          <div class="stat"><strong>∞</strong><span>Always learning</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section tinted">
+      <div class="section-heading reveal">
+        <p class="eyebrow">02 • SKILLS</p>
+        <h2>My <span>toolkit.</span></h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <div class="skill-icon">⌘</div>
+          <h3>Programming</h3>
+          <div class="chips"><span>C</span><span>C++</span><span>Python</span></div>
+        </article>
+        <article class="skill-card reveal">
+          <div class="skill-icon">&lt;/&gt;</div>
+          <h3>Web Development</h3>
+          <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+        <article class="skill-card reveal">
+          <div class="skill-icon">⌁</div>
+          <h3>Computer Science</h3>
+          <div class="chips"><span>DSA</span><span>OOP</span><span>Problem Solving</span></div>
+        </article>
+        <article class="skill-card reveal">
+          <div class="skill-icon">⚙</div>
+          <h3>Tools & Practice</h3>
+          <div class="chips"><span>Git</span><span>GitHub</span><span>VS Code</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">03 • PROJECTS</p>
+        <h2>Things I've <span>built.</span></h2>
+        <p class="section-intro">A selection of projects that reflect my learning, creativity and interest in solving practical problems.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card featured reveal">
+          <div class="project-number">01</div>
+          <div class="project-content">
+            <p class="project-type">HARDWARE + SOFTWARE</p>
+            <h3>Stress Detection Device</h3>
+            <p>
+              A real-world project designed to detect stress using GSR (Galvanic Skin Response)
+              values. The idea combines electronics, sensing and programming to explore
+              technology that can support people in understanding stress levels.
+            </p>
+            <div class="chips"><span>GSR</span><span>Embedded Systems</span><span>Sensors</span></div>
+            <div class="project-links">
+              <a href="#" title="Add project link">Project ↗</a>
+              <a href="#" title="Add GitHub link">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-number">02</div>
+          <div class="project-content">
+            <p class="project-type">WEB DEVELOPMENT</p>
+            <h3>Interactive Surprise Website</h3>
+            <p>
+              A personalized interactive website created with HTML, CSS and JavaScript,
+              featuring multiple sections, animations, clickable interactions and a
+              custom visual experience.
+            </p>
+            <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <div class="project-links">
+              <a href="#" title="Add live website link">Live Demo ↗</a>
+              <a href="#" title="Add GitHub link">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-number">03</div>
+          <div class="project-content">
+            <p class="project-type">ACADEMIC / PRACTICE</p>
+            <h3>DSA Problem Solving</h3>
+            <p>
+              A growing collection of C++ practice focused on arrays, searching,
+              sorting, rotation, maximum/second-largest elements and core problem-solving patterns.
+            </p>
+            <div class="chips"><span>C++</span><span>Arrays</span><span>Algorithms</span></div>
+            <div class="project-links">
+              <a href="#" title="Add GitHub repository">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="note reveal">More projects can be added here as your portfolio grows.</p>
+    </section>
+
+    <section id="education" class="section tinted">
+      <div class="section-heading reveal">
+        <p class="eyebrow">04 • EDUCATION</p>
+        <h2>My <span>journey.</span></h2>
+      </div>
+      <div class="timeline reveal">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2025 — PRESENT</span>
+            <h3>B.Tech — Computer Science & Engineering</h3>
+            <h4>Lovely Professional University (LPU), Punjab</h4>
+            <p>Building foundations in programming, data structures, software development and computer science.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">CURRENT FOCUS</span>
+            <h3>Learning Through Projects</h3>
+            <h4>Programming • Web Development • DSA</h4>
+            <p>Practicing coding concepts and turning them into small, practical projects while preparing for future internships and opportunities.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="achievements" class="section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">05 • ACHIEVEMENTS & LEARNING</p>
+        <h2>Beyond the <span>classroom.</span></h2>
+      </div>
+      <div class="achievement-grid">
+        <article class="achievement-card reveal">
+          <span class="big-icon">🏆</span>
+          <h3>Hackathons & Competitions</h3>
+          <p>Hands-on participation that encourages teamwork, creativity and practical problem solving.</p>
+        </article>
+        <article class="achievement-card reveal">
+          <span class="big-icon">💡</span>
+          <h3>Innovation Projects</h3>
+          <p>Exploring ideas such as the GSR-based stress detection device with a focus on real-world impact.</p>
+        </article>
+        <article class="achievement-card reveal">
+          <span class="big-icon">📚</span>
+          <h3>Continuous Learning</h3>
+          <p>Strengthening programming, DSA, OOP and web development through regular practice and projects.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="certifications" class="section tinted">
+      <div class="section-heading reveal">
+        <p class="eyebrow">06 • CERTIFICATIONS</p>
+        <h2>Proof of <span>learning.</span></h2>
+      </div>
+      <div class="cert-placeholder reveal">
+        <div>
+          <span class="big-icon">📜</span>
+          <h3>My Certifications</h3>
+          <p>Certifications and courses I have completed to strengthen my technical and professional skills.</p>
+        </div>
+        <div class="cert-list">
+          <div><b>Database and SQL</b><img src="c1.jpeg" alt=""><span>Infosys Springboard • 2026</span></div>
+          <div><b>Cyber Security Awareness</b><img src="Screenshot 2026-08-22 171121.png" alt=""><span>WNS Care Foundation • 2026</span></div>
+          <div><b>Spoken English Course</b><img src="c2.jpeg" alt=""><span>Organization • 2026</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="contact-box reveal">
+        <p class="eyebrow">07 • CONTACT</p>
+        <h2>Let's build something<br><span>meaningful.</span></h2>
+        <p>
+          I'm open to internships, learning opportunities, collaborations and interesting
+          projects. Feel free to reach out.
+        </p>
+        <a href="mailto:hpsharma2911@gmail.com" class="btn primary">Say Hello <span>↗</span></a>
+        <div class="contact-details">
+          <a href="mailto:hpsharma2911@gmail.com">hpsharma2911@gmail.com</a>
+          <a href="#" title="Add your LinkedIn URL">LinkedIn</a>
+          <a href="#" title="Add your GitHub URL">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Haripriya Sharma. Built with curiosity & code.</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
